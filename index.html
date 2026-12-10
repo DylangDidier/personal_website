@@ -234,9 +234,9 @@
                                 <h5>My Contributions</h5>
                                 <ul>
                                     <li><strong>NFC Trigger:</strong> Wrote each print's URL to NFC stickers that iPhones and Androids read natively, so one tap opens the viewer in the browser.</li>
-                                    <li><strong>Toolpath Pipeline:</strong> Wrote a Python preprocessor that converts both slicer G-code and industrial robot programs (KUKA, ABB, Universal Robots) into one compact binary format, since no existing web viewer supports robot code.</li>
+                                    <li><strong>Toolpath Pipeline:</strong> Wrote a Python preprocessor that converts G-code files into a compact binary format with a built-in layer index, so the browser can load and display them instantly without parsing anything.</li>
                                     <li><strong>Fast Rendering &amp; Scrubbing:</strong> Built the viewer in Three.js/WebGL and loaded the whole toolpath onto the GPU once, so dragging the slider never rebuilds geometry and stays smooth on a mid-range phone.</li>
-                                    <li><strong>Testing:</strong> Covered the parsing and scrubbing logic with 28 automated tests, catching four real bugs, including a robot park move that threw off the camera framing.</li>
+                                    <li><strong>Testing:</strong> Covered the parsing and scrubbing logic with 28 automated tests, catching four real bugs, including a park move that threw off the camera framing.</li>
                                 </ul>
                             </div>
                             <div class="project-sub-section">
