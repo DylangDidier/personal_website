@@ -218,6 +218,37 @@
                             </div>
                         </div>
                     </div>
+
+                    <!-- Project 6: NFC Toolpath Visualizer -->
+                    <div class="project-detailed-card">
+                        <div class="project-main-header">
+                            <h4>NFC Toolpath Visualizer</h4>
+                            <div class="project-tags"><span>Python</span><span>Three.js / WebGL</span><span>NFC</span></div>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-sub-section">
+                                <h5>Overview</h5>
+                                <p>A finished Haddy print hides the hours of robotic motion behind it. I built an exhibit piece that shows it: tapping an NFC sticker on a print opens a web page (no app needed) where visitors can scrub through the full toolpath layer by layer, exactly as the machine ran it.</p>
+                            </div>
+                            <div class="project-sub-section">
+                                <h5>My Contributions</h5>
+                                <ul>
+                                    <li><strong>NFC Trigger:</strong> Wrote each print's URL to NFC stickers that iPhones and Androids read natively, so one tap opens the viewer in the browser.</li>
+                                    <li><strong>Toolpath Pipeline:</strong> Wrote a Python preprocessor that converts both slicer G-code and industrial robot programs (KUKA, ABB, Universal Robots) into one compact binary format, since no existing web viewer supports robot code.</li>
+                                    <li><strong>Fast Rendering &amp; Scrubbing:</strong> Built the viewer in Three.js/WebGL and loaded the whole toolpath onto the GPU once, so dragging the slider never rebuilds geometry and stays smooth on a mid-range phone.</li>
+                                    <li><strong>Testing:</strong> Covered the parsing and scrubbing logic with 28 automated tests, catching four real bugs, including a robot park move that threw off the camera framing.</li>
+                                </ul>
+                            </div>
+                            <div class="project-sub-section">
+                                <h5>Results</h5>
+                                <ul>
+                                    <li>Shrank a 1.4 MB toolpath to 2.3 KB gzipped, so pages load in seconds on cellular.</li>
+                                    <li>Ships as a self-contained static site with no outside dependencies, so it works even on unreliable gallery wifi.</li>
+                                    <li>One deployment serves every piece in a show, with a single sticker per print.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
 
@@ -232,7 +263,7 @@
                 </div>
 
                 <div class="projects-container">
-                    <!-- Project 6: Auburn–Regions Data Hackathon -->
+                    <!-- Project 7: Auburn–Regions Data Hackathon -->
                     <div class="project-detailed-card">
                         <div class="project-main-header">
                             <h4>Auburn–Regions Data Hackathon: Loan Default Prediction (3rd Place)</h4>
@@ -271,7 +302,7 @@
                         </div>
                     </div>
 
-                    <!-- Project 7: Bitcoin Alpha Trust Network Analysis -->
+                    <!-- Project 8: Bitcoin Alpha Trust Network Analysis -->
                     <div class="project-detailed-card">
                         <div class="project-main-header">
                             <h4>Bitcoin Alpha Trust Network Analysis &amp; Graph Modeling System</h4>
@@ -298,33 +329,6 @@
                                     <li>Found that a small number of users hold a disproportionate share of the network's connections.</li>
                                     <li>Uncovered a serious structural bottleneck: the maximum betweenness centrality was 246x the network average, meaning the platform's stability essentially rests on a small handful of gatekeepers.</li>
                                     <li>Identified a dual behavioral pattern among elite users: negative degree assortativity (−0.16) shows they actively vouch for and connect with newcomers, while positive trust-attribute assortativity (0.098) shows they keep their highest-value transactions within a tight, high-trust core.</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Project 8: Virtual Reality Flight Simulator -->
-                    <div class="project-detailed-card">
-                        <div class="project-main-header">
-                            <h4>Virtual Reality Flight Simulator Environment</h4>
-                            <div class="project-tags"><span>3D Graphics</span><span>Web Dev</span></div>
-                        </div>
-                        <div class="project-body">
-                            <div class="project-sub-section">
-                                <h5>Overview</h5>
-                                <p>Designed a web-based 3D testing environment to model immersive virtual reality mechanics inside a standard browser.</p>
-                            </div>
-                            <div class="project-sub-section">
-                                <h5>My Contributions</h5>
-                                <ul>
-                                    <li>Wrote clean HTML structures and vanilla CSS layouts to control exact 3D positioning.</li>
-                                    <li>Experimented with depth fields, spatial perspective shifts, and custom user perspectives.</li>
-                                </ul>
-                            </div>
-                            <div class="project-sub-section">
-                                <h5>Results</h5>
-                                <ul>
-                                    <li>Gained key technical exposure to early graphics rendering workflows, UI design systems, and rapid code iteration.</li>
                                 </ul>
                             </div>
                         </div>
